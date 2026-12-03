@@ -1,11 +1,10 @@
 .. _how-to-guides:
-
 How-to guides
 =============
 
 These guides walk you through specific tasks.
 
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 1
 
-   push-to-github
+   push_to_git

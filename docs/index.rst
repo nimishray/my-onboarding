@@ -1,6 +1,7 @@
 Project
 =======
 
+New to Git authentication? See :doc:`how-to/push_to_git`.
 
 In this documentation
 ---------------------
