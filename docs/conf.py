@@ -288,7 +288,8 @@ rst_prolog = """
 """
 
 # Configuration for Intersphinx projects
-#
-# intersphinx_mapping = {
-#     "snap": ("https://snapcraft.io/docs/", None),
-# }
+
+intersphinx_mapping = {
+    "sphinx-stack": ("https://documentation.ubuntu.com/sphinx-stack/latest/",
+                      None),
+}
